@@ -1,0 +1,16 @@
+D:\AI\8-Puzzle\8-Puzzle\bin\Debug\net10.0-windows\8-Puzzle.exe
+D:\AI\8-Puzzle\8-Puzzle\bin\Debug\net10.0-windows\8-Puzzle.deps.json
+D:\AI\8-Puzzle\8-Puzzle\bin\Debug\net10.0-windows\8-Puzzle.runtimeconfig.json
+D:\AI\8-Puzzle\8-Puzzle\bin\Debug\net10.0-windows\8-Puzzle.dll
+D:\AI\8-Puzzle\8-Puzzle\bin\Debug\net10.0-windows\8-Puzzle.pdb
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\_8_Puzzle.Form1.resources
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.csproj.GenerateResource.cache
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.GeneratedMSBuildEditorConfig.editorconfig
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.AssemblyInfoInputs.cache
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.AssemblyInfo.cs
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.csproj.CoreCompileInputs.cache
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.dll
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\refint\8-Puzzle.dll
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.pdb
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\8-Puzzle.genruntimeconfig.cache
+D:\AI\8-Puzzle\8-Puzzle\obj\Debug\net10.0-windows\ref\8-Puzzle.dll
